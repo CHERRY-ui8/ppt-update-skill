@@ -1,0 +1,25 @@
+# Input files (template PPTX and source reports)
+input/*
+!input/.gitkeep
+
+# Intermediate files (auto-generated)
+intermediate/*
+!intermediate/.gitkeep
+
+# Output files (auto-generated)
+output/*
+!output/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
